@@ -1,0 +1,9 @@
+configuration:
+  cookie_secure:
+    name: HTTPS only
+    description: Send the sign-in cookie only over HTTPS. Turn on when Blattwerk is reached through a reverse proxy with HTTPS; leave off for plain http://homeassistant:8780.
+  trust_proxy:
+    name: Behind a reverse proxy
+    description: Trust the X-Forwarded-* headers of a reverse proxy in front of Blattwerk (needed for correct client addresses in the sign-in protection).
+network:
+  8080/tcp: Blattwerk web interface

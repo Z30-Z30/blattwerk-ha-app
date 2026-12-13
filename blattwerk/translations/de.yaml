@@ -1,0 +1,9 @@
+configuration:
+  cookie_secure:
+    name: Nur über HTTPS
+    description: Anmelde-Cookie nur über HTTPS senden. Einschalten, wenn Blattwerk über einen Reverse Proxy mit HTTPS erreichbar ist; für http://homeassistant:8780 ausgeschaltet lassen.
+  trust_proxy:
+    name: Hinter einem Reverse Proxy
+    description: Den X-Forwarded-*-Angaben eines vorgeschalteten Reverse Proxys vertrauen (nötig für korrekte Client-Adressen beim Anmeldeschutz).
+network:
+  8080/tcp: Blattwerk-Weboberfläche
